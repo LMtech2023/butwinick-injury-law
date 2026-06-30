@@ -6,303 +6,388 @@
   <title>Butwinick Injury Law | Minnesota Personal Injury Lawyer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-  <!-- TOPBAR -->
   <div class="topbar">
-    <div class="wrap">
-      <div class="tb-l">
-        <span class="pill">★★★★★</span>
-        &nbsp;Trusted 5-Star Personal Injury Representation in Minnesota
-      </div>
-      <div class="tb-r">
-        <a href="#contact">11670 Fountains Dr, Suite 227, Maple Grove, MN</a>
-        <a href="tel:6126624518" class="pill">(612) 662-4518</a>
+    <div class="container topbar__inner">
+      <a class="topbar__link" href="#">
+        <svg class="topbar__icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+        </svg>
+        11670 Fountains Dr, Suite 227, Maple Grove, MN
+      </a>
+      <div class="topbar__right">
+        <a class="topbar__link" href="tel:6126624518">
+          <svg class="topbar__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.6 10.8c1.3 2.6 3.5 4.7 6.1 6l2-2c.3-.3.6-.3.9-.2 1 .3 2 .5 3.1.5.5 0 .9.4.9.9V19c0 .5-.4.9-.9.9C10.7 19.9 4.1 13.3 4.1 5.2c0-.5.4-.9.9-.9h2.7c.5 0 .9.4.9.9 0 1.1.2 2.1.5 3.1.1.3 0 .6-.2.9l-2 1.6z"/>
+          </svg>
+          (612) 662-4518
+        </a>
+        <span class="topbar__note">Available 24/7 &middot; Free Case Review</span>
       </div>
     </div>
   </div>
 
-  <!-- HEADER -->
-  <header id="header">
-    <div class="wrap nav">
-      <a href="#" class="brand">
-        <img src="images/logo.png" alt="Butwinick Injury Law">
+  <header class="header">
+    <nav class="header__nav container">
+      <a class="header__logo" href="#">
+        <img src="assets/images/logo.png" alt="Butwinick Injury Law" width="336" height="96">
       </a>
-      <nav class="menu">
-        <a href="#">Home</a>
-        <a href="#about">About</a>
-        <a href="#practice">Services</a>
-        <a href="#results">Results</a>
-        <a href="#testi">Reviews</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="nav-cta">
-        <span class="ph">(612) 662-4518</span>
-        <a href="#contact" class="btn">Free Consultation</a>
-      </div>
-      <button class="burger" aria-label="Menu">
-        <span></span>
-        <span></span>
-        <span></span>
+      <ul class="header__menu" id="nav-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#practice">Services</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#">Locations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--gold btn--sm header__cta">Free Consultation</a>
+      <button class="header__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
       </button>
-    </div>
+    </nav>
   </header>
 
-  <!-- HERO -->
   <section class="hero">
-    <div class="hero-bg">
-      <img src="images/hero-bg.jpg" alt="Courthouse columns">
-    </div>
-    <div class="wrap">
-      <div class="hero-copy">
-        <span class="eyebrow">5-Star Personal Injury Lawyer</span>
-        <h1>
-          <span>Your Injury.</span>
-          <span class="accent">Our Fight.</span>
-        </h1>
-        <h2>Minnesota Personal Injury Attorney</h2>
-        <p class="quote">"I couldn't ask for a better lawyer!" &mdash; Theresa G.</p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn">Schedule a Free Consultation</a>
-          <a href="tel:6126624518" class="btn btn-ghost">Call (612) 662-4518</a>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="section-eyebrow">Minnesota Personal Injury Attorney</p>
+        <h1 class="hero__title">Your Injury<span class="hero__title-accent">Our Fight</span></h1>
+        <p class="hero__subtitle">5-Star Personal Injury Lawyer</p>
+        <p class="hero__quote">&ldquo;I couldn&rsquo;t ask for a better lawyer!&rdquo; &mdash; Theresa G.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--gold">Schedule a Free Consultation</a>
+          <div class="hero__phone">
+            <span class="hero__phone-label">Call Now &middot; 24/7</span>
+            <a class="hero__phone-number" href="tel:6126624518">(612) 662-4518</a>
+          </div>
         </div>
       </div>
-      <div class="hero-atty">
-        <div class="glow"></div>
-        <img src="images/attorney.png" alt="Attorney Robert Butwinick">
-        <div class="ribbon">
-          <b>Robert Butwinick</b>
-          <span>Founding Attorney</span>
+      <div class="hero__figure">
+        <img class="hero__image" src="assets/images/hero-attorney.png" alt="Attorney Butwinick" width="602" height="658">
+        <div class="hero__badge">
+          <div>
+            <div class="hero__badge-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <strong class="hero__badge-score">5.0</strong>
+          </div>
+          <span class="hero__badge-label">Rated by<br>injury clients</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ACCOLADES -->
-  <div class="accolades">
-    <div class="wrap">
-      <div class="acc">
-        <div class="stars">★★★★★</div>
-        <b>5-Star Rated</b>
-        <small>Client Reviews</small>
+  <section class="accolades">
+    <div class="container accolades__inner">
+      <div class="accolades__item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" stroke="#c9a24a" stroke-width="1.6"/>
+          <path d="M12 7l1.5 3 3.3.5-2.4 2.3.6 3.3L12 14.8 9 16.4l.6-3.3L7.2 10.8l3.3-.5L12 7z" fill="#c9a24a"/>
+        </svg>
+        Avvo Rating
       </div>
-      <div class="acc">
-        <div class="stars">25+</div>
-        <b>Years Experience</b>
-        <small>Proven Track Record</small>
+      <div class="accolades__divider" aria-hidden="true"></div>
+      <div class="accolades__item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3l2.5 5.2 5.7.8-4.1 4 1 5.7L12 21l-5.1 2.7 1-5.7-4.1-4 5.7-.8L12 3z" fill="#c9a24a"/>
+        </svg>
+        5.0 &#9733; Google Reviews
       </div>
-      <div class="acc">
-        <div class="stars">$10M+</div>
-        <b>Recovered</b>
-        <small>For Our Clients</small>
+      <div class="accolades__divider" aria-hidden="true"></div>
+      <div class="accolades__item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 4h12v9a6 6 0 0 1-12 0V4z" stroke="#c9a24a" stroke-width="1.6"/>
+          <path d="M9 20h6M12 19v-2" stroke="#c9a24a" stroke-width="1.6"/>
+        </svg>
+        Super Lawyers&reg;
       </div>
-      <div class="acc">
-        <div class="stars">2,500+</div>
-        <b>Cases Handled</b>
-        <small>Across Minnesota</small>
+      <div class="accolades__divider" aria-hidden="true"></div>
+      <div class="accolades__item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3l7 4v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V7l7-4z" stroke="#c9a24a" stroke-width="1.6"/>
+          <path d="M9 12l2 2 4-4" stroke="#c9a24a" stroke-width="1.6"/>
+        </svg>
+        MN No-Fault Arbitrator
       </div>
-      <div class="acc">
-        <div class="stars">⚖</div>
-        <b>No-Fault Arbitrator</b>
-        <small>State Appointed</small>
+      <div class="accolades__divider" aria-hidden="true"></div>
+      <div class="accolades__item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="9" r="5" stroke="#c9a24a" stroke-width="1.6"/>
+          <path d="M8 13l-1 8 5-3 5 3-1-8" stroke="#c9a24a" stroke-width="1.6"/>
+        </svg>
+        Million Dollar Advocates
       </div>
     </div>
-  </div>
+    <p class="accolades__note">&#9888; Accolade badges shown are placeholders &mdash; replace with the firm&rsquo;s official award graphics before external use</p>
+  </section>
 
-  <!-- ABOUT -->
   <section class="about" id="about">
-    <div class="wrap grid">
-      <div class="about-media reveal swap">
-        <img src="images/about.jpg" alt="Attorney meeting with client">
-        <div class="badge">
-          <b>25+</b>
-          <span>Years of<br>Experience</span>
+    <div class="container about__inner">
+      <div class="about__figure">
+        <img class="about__image" src="assets/images/about.jpg" alt="Attorney meeting with a client" width="800" height="560">
+        <div class="about__frame" aria-hidden="true"></div>
+        <div class="about__stat">
+          <strong class="about__stat-value">$10M+</strong>
+          <span class="about__stat-label">Recovered for clients</span>
         </div>
       </div>
-      <div class="about-copy reveal">
-        <span class="eyebrow">Put 25+ Years of Experience On Your Side</span>
-        <h3>Minnesota Personal Injury Lawyer</h3>
-        <p>Has your life been put in danger or turned upside down as a result of another person's negligence? Your serious and unexpected injury should not be ignored. Butwinick Injury Law can offer you the results-oriented legal counsel you need anywhere in the state of Minnesota. To us, taking on a case is not about "lip service."</p>
-        <p>It is about being available to our clients in their time of need &mdash; combining our unique experience and legal knowledge to get exceptional results so our clients feel personally supported during a difficult and emotional time. We are proud of our reputation in the local community and pride ourselves on being equipped, prepared, and determined to help you pursue your maximum compensation.</p>
-        <a href="#contact" class="btn btn-spaced">Meet Your Attorney</a>
+      <div class="about__content">
+        <p class="section-eyebrow">About the Firm</p>
+        <h2 class="about__title">Put 25+ Years of Experience On Your Side</h2>
+        <p class="about__subtitle">Minnesota Personal Injury Lawyer</p>
+        <p class="about__text">Has your life been put in danger or turned upside down as a result of another person&rsquo;s negligence? Your serious and unexpected injury should not be ignored. Butwinick Injury Law can offer you the results-oriented legal counsel you need anywhere in the state of Minnesota. To us, taking on a case is not about &ldquo;lip service.&rdquo;</p>
+        <p class="about__text">It is about being available to our clients in their time of need. It is about combining our unique experience and legal knowledge to get exceptional results so our clients feel personally supported during a difficult and emotional time. We are proud of our reputation in the local community and pride ourselves on being equipped, prepared, and determined to help you pursue your maximum compensation.</p>
+        <a href="#contact" class="btn btn--gold btn--md">Meet Attorney Butwinick</a>
       </div>
     </div>
   </section>
 
-  <!-- PRACTICE AREAS -->
   <section class="practice" id="practice">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">Areas of Practice</span>
-        <h2>How We Fight For You</h2>
-      </div>
-      <div class="pa-grid">
-        <a class="pa reveal" href="#">
-          <img src="images/practice-auto.jpg" alt="Auto accidents">
-          <div class="pa-body">
-            <div class="num">01</div>
-            <h4>Auto Accidents</h4>
-            <span class="more">Learn More &rarr;</span>
+    <div class="container">
+      <header class="section-header">
+        <p class="section-eyebrow section-header__eyebrow">What We Handle</p>
+        <h2 class="section-header__title">Areas of Practice</h2>
+        <div class="section-header__rule" aria-hidden="true"></div>
+      </header>
+      <div class="practice__grid">
+        <a class="practice-card" href="#">
+          <img class="practice-card__image" src="assets/images/practice-auto.jpg" alt="Auto accidents" width="600">
+          <div class="practice-card__body">
+            <span class="practice-card__number">01</span>
+            <h3 class="practice-card__title">Auto Accidents</h3>
+            <span class="practice-card__link">Learn More</span>
           </div>
         </a>
-        <a class="pa reveal" href="#">
-          <img src="images/practice-catastrophic.jpg" alt="Catastrophic injuries">
-          <div class="pa-body">
-            <div class="num">02</div>
-            <h4>Catastrophic Injuries</h4>
-            <span class="more">Learn More &rarr;</span>
+        <a class="practice-card" href="#">
+          <img class="practice-card__image" src="assets/images/practice-catastrophic.jpg" alt="Catastrophic injuries" width="600">
+          <div class="practice-card__body">
+            <span class="practice-card__number">02</span>
+            <h3 class="practice-card__title">Catastrophic Injuries</h3>
+            <span class="practice-card__link">Learn More</span>
           </div>
         </a>
-        <a class="pa reveal" href="#">
-          <img src="images/practice-motorcycle.jpg" alt="Motorcycle accidents">
-          <div class="pa-body">
-            <div class="num">03</div>
-            <h4>Motorcycle Accidents</h4>
-            <span class="more">Learn More &rarr;</span>
+        <a class="practice-card" href="#">
+          <img class="practice-card__image" src="assets/images/practice-motorcycle.jpg" alt="Motorcycle accidents" width="600">
+          <div class="practice-card__body">
+            <span class="practice-card__number">03</span>
+            <h3 class="practice-card__title">Motorcycle Accidents</h3>
+            <span class="practice-card__link">Learn More</span>
           </div>
         </a>
-        <a class="pa reveal" href="#">
-          <img src="images/practice-premises.jpg" alt="Premises liability">
-          <div class="pa-body">
-            <div class="num">04</div>
-            <h4>Premises Liability</h4>
-            <span class="more">Learn More &rarr;</span>
+        <a class="practice-card" href="#">
+          <img class="practice-card__image" src="assets/images/practice-premises.jpg" alt="Premises liability" width="600">
+          <div class="practice-card__body">
+            <span class="practice-card__number">04</span>
+            <h3 class="practice-card__title">Premises Liability</h3>
+            <span class="practice-card__link">Learn More</span>
           </div>
         </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CASE RESULTS -->
-  <section class="results" id="results">
-    <div class="wrap">
-      <div class="sec-head center reveal">
-        <span class="eyebrow">Case Results</span>
-        <h2>A Record of Real Results</h2>
-      </div>
-      <div class="res-grid">
-        <div class="res reveal">
-          <b>$10+ Million</b>
-          <span>Recovered for injured clients</span>
-          <a href="#">Read More &rarr;</a>
-        </div>
-        <div class="res reveal">
-          <b>2,500+</b>
-          <span>Cases handled with care</span>
-          <a href="#">Read More &rarr;</a>
-        </div>
-        <div class="res reveal">
-          <b>25+ Years</b>
-          <span>Of trusted experience</span>
-          <a href="#">Read More &rarr;</a>
-        </div>
-        <div class="res reveal">
-          <b>Trial-Ready</b>
-          <span>Representation that insurers respect</span>
-          <a href="#">Read More &rarr;</a>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- VALUES -->
+  <section class="cases">
+    <div class="container cases__inner">
+      <header class="section-header">
+        <p class="section-eyebrow section-header__eyebrow">Proven Track Record</p>
+        <h2 class="section-header__title">Case Results</h2>
+        <div class="section-header__rule" aria-hidden="true"></div>
+      </header>
+      <div class="cases__grid">
+        <article class="case-card">
+          <strong class="case-card__value">$10+ Million</strong>
+          <span class="case-card__label">Recovered</span>
+          <a class="case-card__link" href="#">Read More &rarr;</a>
+        </article>
+        <article class="case-card">
+          <strong class="case-card__value">2,500+</strong>
+          <span class="case-card__label">Cases Handled</span>
+          <a class="case-card__link" href="#">Read More &rarr;</a>
+        </article>
+        <article class="case-card">
+          <strong class="case-card__value">25+ Years</strong>
+          <span class="case-card__label">Of Experience</span>
+          <a class="case-card__link" href="#">Read More &rarr;</a>
+        </article>
+        <article class="case-card">
+          <strong class="case-card__value">Trial-Ready</strong>
+          <span class="case-card__label">Representation</span>
+          <a class="case-card__link" href="#">Read More &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="values">
-    <div class="wrap">
-      <div class="sec-head center reveal">
-        <span class="eyebrow">See What Sets Us Apart</span>
-        <h2>Then Experience The Difference Yourself</h2>
-      </div>
-      <div class="val-grid">
-        <div class="val reveal">
-          <div class="vn">01</div>
-          <h4>Results</h4>
-          <p>An excellent history of securing large settlements and verdicts for the people we represent.</p>
-        </div>
-        <div class="val reveal">
-          <div class="vn">02</div>
-          <h4>Reputation</h4>
-          <p>Attorney Butwinick is an appointed Minnesota No-Fault Arbitrator &mdash; respected on both sides of the table.</p>
-        </div>
-        <div class="val reveal">
-          <div class="vn">03</div>
-          <h4>Full-Service</h4>
-          <p>We handle every aspect of your claim, including the insurance issues most firms hand off.</p>
-        </div>
-        <div class="val reveal">
-          <div class="vn">04</div>
-          <h4>Client-Focused</h4>
-          <p>We only represent people &mdash; never insurance companies. Your fight is the only one we take.</p>
-        </div>
+    <div class="container">
+      <header class="section-header">
+        <p class="section-eyebrow section-header__eyebrow">The Butwinick Difference</p>
+        <h2 class="section-header__title">See What Sets Us Apart Then Experience
+The Difference For Yourself</h2>
+        <div class="section-header__rule" aria-hidden="true"></div>
+      </header>
+      <div class="values__grid">
+        <article class="value-card">
+          <div class="value-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 13l4 4L21 5l-2-2-12 12-2-2-2 0z"/></svg>
+          </div>
+          <h3 class="value-card__title">Results</h3>
+          <p class="value-card__text">Excellent history of getting large settlements and verdicts.</p>
+        </article>
+        <article class="value-card">
+          <div class="value-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l2.5 5.5L20 8l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5L12 2z"/></svg>
+          </div>
+          <h3 class="value-card__title">Reputation</h3>
+          <p class="value-card__text">Attorney Butwinick is an appointed Minnesota No-Fault Arbitrator.</p>
+        </article>
+        <article class="value-card">
+          <div class="value-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16v4H4zM4 10h16v4H4zM4 16h10v4H4z"/></svg>
+          </div>
+          <h3 class="value-card__title">Full-Service</h3>
+          <p class="value-card__text">We handle all aspects of a claim, including insurance issues.</p>
+        </article>
+        <article class="value-card">
+          <div class="value-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <circle cx="9" cy="8" r="3.4"/>
+              <path d="M2.5 19c0-3.3 3-5.2 6.5-5.2s6.5 1.9 6.5 5.2zM17 9a3 3 0 1 0-1-5.8M16 14c3 .3 5.5 2 5.5 5"/>
+            </svg>
+          </div>
+          <h3 class="value-card__title">Client-Focused</h3>
+          <p class="value-card__text">We only represent people &ndash; never insurance companies.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- TESTIMONIAL -->
-  <section class="testi" id="testi">
-    <div class="testi-bg">
-      <img src="images/testimonial.jpg" alt="">
-    </div>
-    <div class="wrap">
-      <div class="qmark">"</div>
-      <h3>He and his staff are amazing &mdash; thanks so much</h3>
-      <p>"Bob is not only a good lawyer, he's also an awesome man who made me feel like I was his only client. Very professional and down to earth, he always got back to me and kept me updated. He and his staff are amazing &mdash; thanks so much."</p>
-      <div class="who">Mike P.</div>
+  <section class="testimonial" id="testimonials">
+    <div class="container testimonial__inner">
+      <div class="testimonial__media">
+        <img class="testimonial__image" src="assets/images/testimonial.jpg" alt="Scales of justice" width="800" height="520">
+      </div>
+      <div class="testimonial__body">
+        <p class="section-eyebrow">Client Testimonials</p>
+        <div class="testimonial__mark" aria-hidden="true">&ldquo;</div>
+        <blockquote class="testimonial__quote">He and his staff are amazing &mdash; thanks so much. Bob is not only a good lawyer, he&rsquo;s also an awesome man who made me feel like I was his only client. Very professional and down to earth &mdash; he always got back to me and kept me updated. He and his staff are amazing.</blockquote>
+        <div class="testimonial__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial__author">
+          Mike P.
+          <span class="testimonial__author-role">Verified Client Review</span>
+        </p>
+      </div>
     </div>
   </section>
 
-  <!-- CTA STRIP -->
-  <div class="cta-strip">
-    <div class="wrap">
-      <h3>Injured? Don't Face the Insurance Companies Alone.</h3>
-      <a href="#contact" class="btn">Schedule a Free Consultation</a>
+  <section class="cta" id="contact">
+    <div class="container cta__inner">
+      <div class="cta__content">
+        <p class="section-eyebrow">Free, No-Obligation Case Review</p>
+        <h2 class="cta__title">Let&rsquo;s Talk About Your Case</h2>
+        <p class="cta__text">Tell us what happened. We&rsquo;ll review your situation, explain your options, and fight for the maximum compensation you deserve &mdash; anywhere in Minnesota.</p>
+        <div class="cta__phone">
+          <div class="cta__phone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M6.6 10.8c1.3 2.6 3.5 4.7 6.1 6l2-2c.3-.3.6-.3.9-.2 1 .3 2 .5 3.1.5.5 0 .9.4.9.9V19c0 .5-.4.9-.9.9C10.7 19.9 4.1 13.3 4.1 5.2c0-.5.4-.9.9-.9h2.7c.5 0 .9.4.9.9 0 1.1.2 2.1.5 3.1.1.3 0 .6-.2.9l-2 1.6z"/>
+            </svg>
+          </div>
+          <div>
+            <span class="cta__phone-label">Call Now &middot; Available 24/7</span>
+            <strong class="cta__phone-number">(612) 662-4518</strong>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" action="#" method="post">
+        <h3 class="contact-form__title">Request Your Free Consultation</h3>
+        <p class="contact-form__subtitle">Confidential &middot; No fee unless we win.</p>
+        <div class="contact-form__row">
+          <div class="contact-form__field">
+            <label class="contact-form__label" for="contact-name">Name</label>
+            <input class="contact-form__input" type="text" id="contact-name" name="name" placeholder="Full name" autocomplete="name">
+          </div>
+          <div class="contact-form__field">
+            <label class="contact-form__label" for="contact-phone">Phone</label>
+            <input class="contact-form__input" type="tel" id="contact-phone" name="phone" placeholder="(___) ___-____" autocomplete="tel">
+          </div>
+        </div>
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="contact-email">Email</label>
+          <input class="contact-form__input" type="email" id="contact-email" name="email" placeholder="you@email.com" autocomplete="email">
+        </div>
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="contact-client">Are you a new client?</label>
+          <select class="contact-form__select" id="contact-client" name="client">
+            <option value="">Please select</option>
+            <option value="new">Yes, I&rsquo;m a new client</option>
+            <option value="current">No, I&rsquo;m a current client</option>
+          </select>
+        </div>
+        <div class="contact-form__field">
+          <label class="contact-form__label" for="contact-message">Message</label>
+          <textarea class="contact-form__textarea" id="contact-message" name="message" placeholder="Briefly describe what happened..."></textarea>
+        </div>
+        <button class="btn btn--gold btn--full contact-form__submit" type="submit">Schedule a Free Consultation</button>
+        <p class="contact-form__disclaimer">By submitting, you agree to be contacted about your inquiry. Submitting does not create an attorney-client relationship.</p>
+      </form>
     </div>
-  </div>
+  </section>
 
-  <!-- FOOTER -->
-  <footer id="contact">
-    <div class="wrap">
-      <div class="ft-grid">
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__columns">
         <div>
-          <span class="bn">Butwinick Injury Law</span>
-          <div class="bs">Minnesota Personal Injury</div>
-          <p>Results-oriented personal injury representation anywhere in the state of Minnesota. We only represent people &mdash; never insurance companies.</p>
-          <p class="ft-call"><a href="tel:6126624518">(612) 662-4518</a></p>
+          <a class="footer__logo" href="#">
+            <img src="assets/images/logo.png" alt="Butwinick Injury Law" width="336" height="96">
+          </a>
+          <p class="footer__text">Results-oriented personal injury counsel serving clients anywhere in the state of Minnesota. We only represent people &ndash; never insurance companies.</p>
         </div>
         <div>
-          <h5>Explore</h5>
-          <ul>
-            <li><a href="#">Home</a></li>
+          <h4 class="footer__heading">Practice Areas</h4>
+          <ul class="footer__list">
+            <li><a href="#">Auto Accidents</a></li>
+            <li><a href="#">Catastrophic Injuries</a></li>
+            <li><a href="#">Motorcycle Accidents</a></li>
+            <li><a href="#">Premises Liability</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__list">
             <li><a href="#about">About</a></li>
             <li><a href="#practice">Services</a></li>
-            <li><a href="#results">Case Results</a></li>
-            <li><a href="#testi">Reviews</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
         <div>
-          <h5>Practice Areas</h5>
-          <ul>
-            <li><a href="#practice">Auto Accidents</a></li>
-            <li><a href="#practice">Catastrophic Injuries</a></li>
-            <li><a href="#practice">Motorcycle Accidents</a></li>
-            <li><a href="#practice">Premises Liability</a></li>
-          </ul>
-        </div>
-        <div>
-          <h5>Visit Us</h5>
-          <p>11670 Fountains Dr<br>Suite 227<br>Maple Grove, MN</p>
-          <a href="#contact" class="btn btn-spaced-sm">Free Consultation</a>
+          <h4 class="footer__heading">Get In Touch</h4>
+          <div class="footer__contact">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+            </svg>
+            <span>11670 Fountains Dr, Suite 227<br>Maple Grove, MN</span>
+          </div>
+          <div class="footer__contact">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.6 10.8c1.3 2.6 3.5 4.7 6.1 6l2-2c.3-.3.6-.3.9-.2 1 .3 2 .5 3.1.5.5 0 .9.4.9.9V19c0 .5-.4.9-.9.9C10.7 19.9 4.1 13.3 4.1 5.2c0-.5.4-.9.9-.9h2.7c.5 0 .9.4.9.9 0 1.1.2 2.1.5 3.1.1.3 0 .6-.2.9l-2 1.6z"/>
+            </svg>
+            <span><a href="tel:6126624518">(612) 662-4518</a></span>
+          </div>
         </div>
       </div>
-      <div class="ft-bottom">
-        <span>&copy; 2026 Butwinick Injury Law. All rights reserved.</span>
-        <span>Design concept by Leaders Marketing</span>
+      <div class="footer__bottom">
+        <span>&copy; 2025 Butwinick Injury Law. All rights reserved.</span>
+        <span>Attorney advertising. Prior results do not guarantee a similar outcome.</span>
       </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
